@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>INAU - Servicios Técnicos Universitarios</title>
+  <meta name="description" content="INAU - Soporte técnico, armado de PCs y capacitación informática profesional.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="logo.ico">
+
+ 
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <i class="fa-solid fa-microchip"></i>
+        <span>INAU</span>
+      </div>
+      <button class="login-btn" id="loginBtn"><i class="fa-solid fa-user"></i> Iniciar Sesión</button>
+    </div>
+    <h1>Instalación Necesaria de Aplicaciones Universitarias</h1>
+    <p>Soporte técnico, armado de PCs y clases personalizadas</p>
+  </header>
+
+
+  <div id="loginModal" class="modal">
+    <div class="modal-content fade-in">
+      <span class="close">&times;</span>
+      <h2>Ingresar</h2>
+      <form class="login-form">
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" placeholder="Usuario o Email" required>
+
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" placeholder="Contraseña" required>
+
+        <button type="submit">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+
+  <main class="container">
+    <h2 class="fade-in">¿Qué servicios ofrecemos?</h2>
+    <div class="servicios">
+      <div class="servicio fade-in">
+        <h3><i class="fa-solid fa-puzzle-piece"></i> Instalación de programas</h3>
+        <p>AutoCAD, Photoshop, Revit, Office y todo software necesario para cursar o trabajar.</p>
+      </div>
+      <div class="servicio fade-in">
+        <h3><i class="fa-solid fa-screwdriver-wrench"></i> Reparación y mantenimiento</h3>
+        <p>Formateo, limpieza de virus, mejora de rendimiento y diagnósticos generales.</p>
+      </div>
+      <div class="servicio fade-in">
+        <h3><i class="fa-solid fa-computer"></i> Armado de computadoras</h3>
+        <p>PCs a medida para arquitectura, diseño, juegos o tareas generales. Asesoramiento incluido.</p>
+      </div>
+      <div class="servicio fade-in">
+        <h3><i class="fa-solid fa-graduation-cap"></i> Clases personalizadas</h3>
+        <p>Aprendé a usar AutoCAD, Photoshop, Excel, PowerPoint y más con clases uno a uno.</p>
+      </div>
+      <div class="servicio fade-in">
+        <h3><i class="fa-solid fa-rocket"></i> Optimización de equipos</h3>
+        <p>Actualización de software, configuración de arranque y mejora de velocidad general.</p>
+      </div>
+      <div class="servicio fade-in">
+        <h3><i class="fa-solid fa-headset"></i> Asesoramiento técnico</h3>
+        <p>Consultoría para estudiantes, docentes y profesionales con dudas sobre su equipo.</p>
+      </div>
+    </div>
+
+   
+    <h2 class="fade-in">Realizá tu Consulta</h2>
+    <form class="contact-form fade-in" action="#" method="POST">
+      <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+      <input type="email" name="email" placeholder="Tu email" required>
+      <textarea name="mensaje" placeholder="Contanos tu problema o consulta..." rows="4" required></textarea>
+      <button type="submit">Enviar Consulta</button>
+    </form>
+  </main>
+
+  <div class="nota fade-in">
+    *Haber correspondido a mayo 2025. Ante cualquier duda, consulte su base de datos.
+  </div>
+
+  <footer>
+    <p>© 2025 INAU - Todos los derechos reservados.</p>
+    <p><i class="fa-solid fa-envelope"></i> contacto@inau.com | 
+       <i class="fa-brands fa-whatsapp"></i> +54 9 11 5555-5555</p>
+  </footer>
+
+
+  <div id="notificacion" class="notificacion">Consulta enviada ✅</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
